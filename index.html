@@ -2,15 +2,16 @@
 <html lang="vi">
 
 <head>
+    <link rel="stylesheet" href="styles.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CampusMart — Catalog (Buoi 2)</title>
+    <title>CampusMart — CSS (Buoi 3)</title>
 </head>
 
 <body>
-    <header>
+    <header class="cm-header">
         <h1 data-testid="cm-brand">CampusMart</h1>
-        <nav data-testid="cm-nav" aria-label="Menu chinh">
+        <nav class="cm-nav" data-testid="cm-nav" aria-label="Menu chinh">
             <ul>
                 <li><a id="#products">Trang chủ</a></li>
                 <li><a id="#categories">Sản phẩm</a></li>
@@ -32,7 +33,7 @@
         <section id="products">
             <img src="https://via.placeholder.com/150" alt="Ban phim Keychron K2" width="150">
 
-            <table data-testid="cm-product-table" border="1">
+            <table class="cm-table" data-testid="cm-product-table" border="1">
                 <caption>Danh sach san pham CORE.</caption>
                 <thead>
                     <tr>
@@ -226,7 +227,7 @@
         <p>&copy; 2026 CampusMart</p>
     </footer>
 
-    <!-- CM_EXPECT product_count=8 category_count=3 inventory_value=41380000 form_count=2 figure_count=8 -->
+    <!-- CM_EXPECT product_count=8 inventory_value=41380000 css_external=true tokens=cm-primary,cm-bg -->
 </body>
 
 </html>
